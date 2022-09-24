@@ -51,6 +51,7 @@ player.GetCategories().AddAll();
 
 
 ## Configuring/Using Topis Source Manager
+The Topis Source Manager plugin does not require any configuration in Lavalink4Net. All you have to do is install it in Lavalink as a plugin and [**enqueue**](https://github.com/angelobreuer/Lavalink4NET/wiki/Tracks#getting-tracks) tracks like you would normally.
 
 
 ## Configuring/Using Lavalink Filter Plugin
@@ -67,4 +68,4 @@ await player.Filters.CommitAsync();
 ```
 
 ## Configuring/Using DuncteBot
-
+The DuncteBot plugin does not require any configuration in Lavalink4Net. All you have to do is install it in Lavalink as a plugin and [**enqueue**](https://github.com/angelobreuer/Lavalink4NET/wiki/Tracks#getting-tracks) tracks like you would normally.
