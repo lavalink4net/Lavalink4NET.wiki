@@ -48,7 +48,30 @@ player.GetCategories().AddAll();
 ```
 
 ## Configuring/Using Google Cloud TTS
+You can implement a basic version of the Google TTS system with the following code:
+```cs
+var track = await _audioService.GetTextToSpeechTrackAsync("Hello!").ConfigureAwait(false);
+await player.PushTrackAsync(track).ConfigureAwait(false);
+```
 
+or you can configure more advanced settings using the following code:
+```cs
+var input = new SynthesisInput { Text = text, };
+
+var options = new VoiceSelectionParameters
+{
+	Gender = SsmlVoiceGender.Male,
+	LanguageCode = "de-DE",
+};
+
+var config = new AudioConfiguration
+{
+	Pitch = 2F,
+};
+
+var track = await _audioService.GetTextToSpeechTrackAsync(input, options, config).ConfigureAwait(false);
+await player.PushTrackAsync(track).ConfigureAwait(false);
+```
 
 ## Configuring/Using Topis Source Manager
 The Topis Source Manager plugin does not require any configuration in Lavalink4Net. All you have to do is install it in Lavalink as a plugin and [**enqueue**](https://github.com/angelobreuer/Lavalink4NET/wiki/Tracks#getting-tracks) tracks like you would normally.
