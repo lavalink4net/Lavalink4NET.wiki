@@ -2,6 +2,7 @@
 + [Cluster](https://github.com/angelobreuer/Lavalink4NET/wiki/Cluster)
 + [Creating a client wrapper](https://github.com/angelobreuer/Lavalink4NET/wiki/Creating-a-client-wrapper)
 + [Custom Players](https://github.com/angelobreuer/Lavalink4NET/wiki/Custom-Players)
++ [Plugins/Integrations](https://github.com/angelobreuer/Lavalink4NET/wiki/Integrations)
 + [Inactivity Tracking](https://github.com/angelobreuer/Lavalink4NET/wiki/Inactivity-Tracking)
   + [Setting up the service](https://github.com/angelobreuer/Lavalink4NET/wiki/Inactivity-Tracking#setting-up-the-service)
   + [Example Options](https://github.com/angelobreuer/Lavalink4NET/wiki/Inactivity-Tracking#example-options)
