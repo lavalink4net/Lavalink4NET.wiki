@@ -6,11 +6,11 @@ The default implementation of the lavalink player. All players depend on this pl
 
 ## QueuedLavalinkPlayer
 
-Supports track queuing.
+Based on the base LavalinkPlayer plus supports track queuing.
 
 ## VoteLavalinkPlayer
 
-Supports track skip voting.
+Based on the QueuedLavalinkPlayer plus supports skip voting.
 
 --------------------------------------------------------------------------------
 
