@@ -90,5 +90,11 @@ player.Filters.Echo(options);
 await player.Filters.CommitAsync();
 ```
 
+Due to these being external filters, the process to get the current values of them are also differnet. For example, you can get the current values of the echo filter with this:
+```cs
+var echoDelay = (player.Filters?[EchoFilterOptions.Name] as EchoFilterOptions)?.Delay ?? 1;
+var echoDecay = (player.Filters?[EchoFilterOptions.Name] as EchoFilterOptions)?.Decay ?? 0;
+```
+
 ## Configuring/Using DuncteBot
 The DuncteBot plugin does not require any configuration in Lavalink4Net. All you have to do is install it in Lavalink as a plugin and [**enqueue**](https://github.com/angelobreuer/Lavalink4NET/wiki/Tracks#getting-tracks) tracks like you would normally.
