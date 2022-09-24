@@ -47,7 +47,6 @@ player.GetCategories().Remove(SegmentCategory.OfftopicMusic);
 player.GetCategories().AddAll();
 ```
 
-
 ## Configuring/Using Google Cloud TTS
 
 
@@ -55,7 +54,17 @@ player.GetCategories().AddAll();
 
 
 ## Configuring/Using Lavalink Filter Plugin
+The lavalink filter plugin does not require any configuration in Lavalink4Net. All you have to do is install it in Lavalink as a plugin and use the following code to apply it:
+```cs
+var options = new EchoFilterOptions
+{
+	Delay = 1,
+	Decay = 0
+};
 
+player.Filters.Echo(options);
+await player.Filters.CommitAsync();
+```
 
 ## Configuring/Using DuncteBot
 
