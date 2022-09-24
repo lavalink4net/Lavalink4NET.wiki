@@ -5,8 +5,8 @@
 ```csharp
 var audioService = new LavalinkNode(new LavalinkNodeOptions
 {
-    RestUri = "http://localhost:8080/",
-    WebSocketUri = "ws://localhost:8080/",
+    RestUri = "http://localhost:2333/",
+    WebSocketUri = "ws://localhost:2333/",
     Password = "youshallnotpass"
 }, new DiscordClientWrapper(client));
 ```
@@ -41,8 +41,8 @@ var serviceProvider = new ServiceCollection()
 
     .AddSingleton(new LavalinkNodeOptions // consider using a configuration
     {
-        RestUri = "http://localhost:8080/",
-        WebSocketUri = "ws://localhost:8080/",
+        RestUri = "http://localhost:2333/",
+        WebSocketUri = "ws://localhost:2333/",
         Password = "youshallnotpass"
     })
     // [ Other services ]
@@ -68,8 +68,8 @@ UserAgent|The user agent header value; or null to disable the addition of the he
 ```csharp
 var options = new LavalinkNodeOptions
 {
-    RestUri = "http://localhost:8080/",
-    WebSocketUri = "ws://localhost:8080/",
+    RestUri = "http://localhost:2333/",
+    WebSocketUri = "ws://localhost:2333/",
     Password = "youshallnotpass",
     AllowResuming = true,
     BufferSize = 1024 * 1024 // 1 MiB
@@ -85,10 +85,10 @@ AllowResuming     | A value indicating whether it should be tried to resume the 
 BufferSize        | The internal receive buffer size (buffer can overflow and will be stored in a infinity-expanding buffer)        | 1048576 (`1 MiB`)
 DisconnectOnStop  | A value indicating whether a player should disconnect if the playing track stops and there are no enqueued.     | true
 ReconnectStrategy | The reconnect strategy to use when the connection to the Lavalink server was lost.                              | `ReconnectStrategies.DefaultStrategy`
-WebSocketUri      | The WebSocket Endpoint URI of the Lavalink server.                                                              | `ws://localhost:8080/`
+WebSocketUri      | The WebSocket Endpoint URI of the Lavalink server.                                                              | `ws://localhost:2333/`
 DebugPayloads     | A value indicating whether the payload I/O should be logged.                                                    | false
 Password          | The lavalink node password (see your `application.yml`)                                                         | `youshallnotpass`
-RestUri           | The RESTful HTTP API endpoint URI of the Lavalink node(see your `application.yml`)                              | `http://localhost:8080/`
+RestUri           | The RESTful HTTP API endpoint URI of the Lavalink node(see your `application.yml`)                              | `http://localhost:2333/`
 
 --------------------------------------------------------------------------------
 
