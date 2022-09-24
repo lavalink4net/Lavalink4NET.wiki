@@ -1,0 +1,1 @@
+[Lavalink4NET](https://github.com/angelobreuer/Lavalink4NET) Wiki - *Licensed under [MIT](https://github.com/angelobreuer/Lavalink4NET/blob/master/LICENSE)*
